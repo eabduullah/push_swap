@@ -6,7 +6,7 @@
 /*   By: eabdulla <eabdulla@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/01 09:45:29 by eabdulla          #+#    #+#             */
-/*   Updated: 2026/12/11 03:02:42 by eabdulla         ###   ########.fr       */
+/*   Updated: 2026/12/12 09:38:46 by eabdulla         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -73,10 +73,8 @@ double	compute_disorder(t_stack *s);
 void	sort_two(t_stack *a);
 void	sort_three(t_stack *a);
 
-
 int		find_position(t_stack *s, int target_index);
 void	bring_to_top(t_stack *a, int pos);
-
 
 void	sort_simple(t_stack *a, t_stack *b);
 void	sort_stack(t_stack *a, t_stack *b);

@@ -6,12 +6,11 @@
 /*   By: eabdulla <eabdulla@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/09 05:34:39 by eabdulla          #+#    #+#             */
-/*   Updated: 2026/12/12 09:11:09 by eabdulla         ###   ########.fr       */
+/*   Updated: 2026/12/12 09:41:04 by eabdulla         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
-#include <stdio.h>
 
 int	main(int ac, char **av)
 {
