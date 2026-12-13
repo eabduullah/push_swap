@@ -6,7 +6,7 @@
 /*   By: eabdulla <eabdulla@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/01 09:45:29 by eabdulla          #+#    #+#             */
-/*   Updated: 2026/12/12 09:38:46 by eabdulla         ###   ########.fr       */
+/*   Updated: 2026/12/13 23:13:00 by eabdulla         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -41,7 +41,7 @@ void	push_front(t_stack *stack, t_node *node);
 void	push_back(t_stack *stack, t_node *node);
 
 void	push(t_stack *from, t_stack *to);
-void	pa(t_stack *a, t_stack *b);
+void	pa(t_stack *b, t_stack *a);
 void	pb(t_stack *a, t_stack *b);
 
 void	rotate(t_stack *s);
@@ -70,14 +70,16 @@ void	init_stack(t_stack *s);
 void	assign_index(t_stack *a);
 double	compute_disorder(t_stack *s);
 
-void	sort_two(t_stack *a);
 void	sort_three(t_stack *a);
 
 int		find_position(t_stack *s, int target_index);
 void	bring_to_top(t_stack *a, int pos);
 
 void	sort_simple(t_stack *a, t_stack *b);
-void	sort_stack(t_stack *a, t_stack *b);
 int		is_sorted(t_stack *a);
 
+void	bring_to_top_b(t_stack *b, int pos);
+int		ft_sqrt(int n);
+void	pull_back(t_stack *a, t_stack *b);
+void	sort_medium(t_stack *a, t_stack *b);
 #endif
