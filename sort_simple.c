@@ -6,7 +6,7 @@
 /*   By: eabdulla <eabdulla@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/11 01:56:49 by eabdulla          #+#    #+#             */
-/*   Updated: 2026/12/11 23:40:22 by eabdulla         ###   ########.fr       */
+/*   Updated: 2026/12/13 23:17:41 by eabdulla         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -27,7 +27,9 @@ void	sort_simple(t_stack *a, t_stack *b)
 		pb(a, b);
 		target++;
 	}
-	if (a->size == 2 || a->size == 3)
+	if (a->size == 2)
+		sa(a);
+	else if (a->size == 3)
 		sort_three(a);
 	while (b->size > 0)
 		pa(b, a);
