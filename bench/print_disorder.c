@@ -1,29 +1,27 @@
 /* ************************************************************************** */
 /*                                                                            */
 /*                                                        :::      ::::::::   */
-/*   is_valid_number.c                                  :+:      :+:    :+:   */
+/*   print_disorder.c                                   :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
 /*   By: eabdulla <eabdulla@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/12/07 21:44:43 by eabdulla          #+#    #+#             */
-/*   Updated: 2026/12/11 22:24:12 by eabdulla         ###   ########.fr       */
+/*   Created: 2026/12/15 11:31:55 by eabdulla          #+#    #+#             */
+/*   Updated: 2026/12/15 12:17:30 by eabdulla         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "push_swap.h"
+#include "../push_swap.h"
 
-int	is_valid_number(char *s)
+void	print_disorder(double d)
 {
-	int	i;
+	int	whole;
 
-	i = 0;
-	if (s[i] == '-' || s[i] == '+')
-		i++;
-	if (!s[i])
-		return (0);
-	while (s[i] >= '0' && s[i] <= '9')
-		i++;
-	if (s[i])
-		return (0);
-	return (1);
+	whole = (d * 10000);
+	put_str("[bench] disorder: ");
+	put_nbr(whole / 100);
+	put_str(".");
+	if (whole % 100 < 10)
+		put_str("0");
+	put_nbr(whole % 100);
+	put_str("%\n");
 }

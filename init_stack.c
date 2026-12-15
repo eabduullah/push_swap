@@ -6,7 +6,7 @@
 /*   By: eabdulla <eabdulla@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/11 22:46:22 by eabdulla          #+#    #+#             */
-/*   Updated: 2026/12/11 22:46:58 by eabdulla         ###   ########.fr       */
+/*   Updated: 2026/12/14 13:02:11 by eabdulla         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -19,5 +19,6 @@ void	init_stack(t_stack *s)
 		s->top = NULL;
 		s->bottom = NULL;
 		s->size = 0;
+		s->ops = NULL;
 	}
 }

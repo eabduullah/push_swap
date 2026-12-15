@@ -6,7 +6,7 @@
 /*   By: eabdulla <eabdulla@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/07 00:27:36 by eabdulla          #+#    #+#             */
-/*   Updated: 2026/12/12 09:18:58 by eabdulla         ###   ########.fr       */
+/*   Updated: 2026/12/14 13:12:05 by eabdulla         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -27,6 +27,7 @@ void	rra(t_stack *a)
 	if (a->size < 2)
 		return ;
 	reverse_rotate(a);
+	a->ops[RRA]++;
 	write(1, "rra\n", 4);
 }
 
@@ -35,6 +36,7 @@ void	rrb(t_stack *b)
 	if (b->size < 2)
 		return ;
 	reverse_rotate(b);
+	b->ops[RRB]++;
 	write(1, "rrb\n", 4);
 }
 
@@ -44,5 +46,6 @@ void	rrr(t_stack *a, t_stack *b)
 		return ;
 	reverse_rotate(a);
 	reverse_rotate(b);
+	a->ops[RRR]++;
 	write(1, "rrr\n", 4);
 }

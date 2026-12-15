@@ -6,7 +6,7 @@
 /*   By: eabdulla <eabdulla@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/13 20:42:25 by eabdulla          #+#    #+#             */
-/*   Updated: 2026/12/13 22:24:49 by eabdulla         ###   ########.fr       */
+/*   Updated: 2026/12/14 11:57:36 by eabdulla         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -29,6 +29,8 @@ void	sort_medium(t_stack *a, t_stack *b)
 		{
 			pushed++;
 			pb(a, b);
+			if (b->top->index < limit - chunk / 2)
+				rb(b);
 			if (pushed == limit)
 				limit += chunk;
 		}
@@ -49,14 +51,4 @@ void	pull_back(t_stack *a, t_stack *b)
 		pa(b, a);
 		target--;
 	}
-}
-
-int	ft_sqrt(int n)
-{
-	int	i;
-
-	i = 1;
-	while (i <= n / i)
-		i++;
-	return (i - 1);
 }

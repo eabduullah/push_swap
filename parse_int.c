@@ -6,11 +6,27 @@
 /*   By: eabdulla <eabdulla@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/11 22:23:56 by eabdulla          #+#    #+#             */
-/*   Updated: 2026/12/11 22:24:39 by eabdulla         ###   ########.fr       */
+/*   Updated: 2026/12/15 10:13:57 by eabdulla         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
+
+int	is_valid_number(char *s)
+{
+	int	i;
+
+	i = 0;
+	if (s[i] == '-' || s[i] == '+')
+		i++;
+	if (!s[i])
+		return (0);
+	while (s[i] >= '0' && s[i] <= '9')
+		i++;
+	if (s[i])
+		return (0);
+	return (1);
+}
 
 int	parse_int(char *s, int *out)
 {
@@ -35,6 +51,6 @@ int	parse_int(char *s, int *out)
 		if ((result * n) < INT_MIN || (result * n) > INT_MAX)
 			return (0);
 	}
-	*out = (result * n);
+	*out = (int)(result * n);
 	return (1);
 }

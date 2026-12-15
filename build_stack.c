@@ -6,19 +6,19 @@
 /*   By: eabdulla <eabdulla@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/09 04:15:07 by eabdulla          #+#    #+#             */
-/*   Updated: 2026/12/11 22:46:32 by eabdulla         ###   ########.fr       */
+/*   Updated: 2026/12/14 11:23:32 by eabdulla         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
 
-int	build_stack(t_stack *a, int ac, char **av)
+int	build_stack(t_stack *a, int start, int ac, char **av)
 {
 	t_node	*node;
 	int		value;
 	int		i;
 
-	i = 1;
+	i = start;
 	while (i < ac)
 	{
 		if (!parse_int(av[i], &value) || has_duplicate(a, value))

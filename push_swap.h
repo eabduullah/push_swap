@@ -6,12 +6,29 @@
 /*   By: eabdulla <eabdulla@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/01 09:45:29 by eabdulla          #+#    #+#             */
-/*   Updated: 2026/12/13 23:13:00 by eabdulla         ###   ########.fr       */
+/*   Updated: 2026/12/15 12:14:03 by eabdulla         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #ifndef PUSH_SWAP_H
 # define PUSH_SWAP_H
+
+# define ADAPTIVE 0
+# define SIMPLE   1
+# define MEDIUM   2
+# define COMPLEX  3
+
+# define SA  0
+# define SB  1
+# define SS  2
+# define PA  3
+# define PB  4
+# define RA  5
+# define RB  6
+# define RR  7
+# define RRA 8
+# define RRB 9
+# define RRR 10
 
 # include <stdlib.h>
 # include <unistd.h>
@@ -30,10 +47,19 @@ typedef struct s_stack
 	t_node	*top;
 	t_node	*bottom;
 	int		size;
+	int		*ops;
 }	t_stack;
 
-t_node	*new_node(int value);
+typedef struct s_ctx
+{
+	int		ops[11];
+	int		strategy;
+	int		bench;
+	int		used;
+	double	disorder;
+}	t_ctx;
 
+t_node	*new_node(int value);
 t_node	*pop_front(t_stack *stack);
 t_node	*pop_back(t_stack *stack);
 
@@ -63,7 +89,7 @@ int		is_valid_number(char *s);
 int		parse_int(char *s, int *out);
 
 int		has_duplicate(t_stack *a, int value);
-int		build_stack(t_stack *a, int argc, char **argv);
+int		build_stack(t_stack *a, int start, int ac, char **av);
 void	free_stack(t_stack *s);
 void	init_stack(t_stack *s);
 
@@ -82,4 +108,21 @@ void	bring_to_top_b(t_stack *b, int pos);
 int		ft_sqrt(int n);
 void	pull_back(t_stack *a, t_stack *b);
 void	sort_medium(t_stack *a, t_stack *b);
+
+int		get_max_bits(int max_index);
+void	sort_radix(t_stack *a, t_stack *b);
+
+int		ft_strcmp(char *s1, char *s2);
+int		parse_flags(int ac, char **av, int *strategy, int *bench);
+
+void	sort_adaptive(t_stack *a, t_stack *b, t_ctx *ctx);
+
+void	put_str(char *s);
+void	put_nbr(long n);
+int		total_ops(int *ops);
+void	print_total(int *ops);
+void	print_range(int *ops, int from, int to);
+void	print_disorder(double d);
+void	print_strategy(t_ctx *ctx);
+void	print_bench(t_ctx *ctx);
 #endif
