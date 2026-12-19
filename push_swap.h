@@ -6,7 +6,7 @@
 /*   By: eabdulla <eabdulla@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/01 09:45:29 by eabdulla          #+#    #+#             */
-/*   Updated: 2026/12/15 12:14:03 by eabdulla         ###   ########.fr       */
+/*   Updated: 2026/12/19 12:18:44 by eabdulla         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -109,10 +109,10 @@ int		ft_sqrt(int n);
 void	pull_back(t_stack *a, t_stack *b);
 void	sort_medium(t_stack *a, t_stack *b);
 
-int		get_max_bits(int max_index);
 void	sort_radix(t_stack *a, t_stack *b);
 
 int		ft_strcmp(char *s1, char *s2);
+char	**ft_split(char *s, char c);
 int		parse_flags(int ac, char **av, int *strategy, int *bench);
 
 void	sort_adaptive(t_stack *a, t_stack *b, t_ctx *ctx);
